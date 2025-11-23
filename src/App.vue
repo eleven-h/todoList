@@ -2,7 +2,7 @@
   <div id="app">
     <header class="app-header">
       <div class="container">
-        <h1>📝 Silver Todo</h1>
+        <h1>📝Todo</h1>
         <p>简洁高效的待办事项管理工具</p>
       </div>
     </header>
@@ -24,7 +24,7 @@
 
     <footer class="app-footer">
       <div class="container">
-        <p>© 2025 Silver Todo - 基于 Vue 3 + TypeScript 构建</p>
+        <p>© 2025 Todo - 基于 Vue 3 + TypeScript 构建</p>
       </div>
     </footer>
   </div>
